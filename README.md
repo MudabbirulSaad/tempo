@@ -260,9 +260,9 @@ stock-prediction/
 
 For questions, suggestions, or collaboration opportunities:
 
-- 📧 **Email**: [105281389@student.swin.edu.au](mailto:105281389@student.swin.edu.au)
 - 🐙 **GitHub**: [mudabbirulsaad](https://github.com/mudabbirulsaad)
 - 💼 **LinkedIn**: [Mudabbirul Saad](https://www.linkedin.com/in/mudabbirul-saad-b71a0a211/)
+- 🌐 **Portfolio**: [mudabbirulsaad.com](https://mudabbirulsaad.com)
 
 ---
 
